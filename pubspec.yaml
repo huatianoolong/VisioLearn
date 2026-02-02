@@ -1,0 +1,37 @@
+name: visiolearn
+description: A subject-based visual learning tool for Malaysian students
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  web: ^1.0.0 
+  google_fonts: ^6.1.0
+  image: ^4.1.3
+  http: ^1.1.0
+  flutter_tts: ^3.8.5
+  path_provider: ^2.1.1
+  intl: ^0.19.0
+  cupertino_icons: ^1.0.8
+  permission_handler: ^11.0.1 
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  image_picker: ^1.1.2
+  connectivity_plus: ^5.0.0
+  flutter_dotenv: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - lib/assets/images/VisioLearn_logo.png
+    - .env
