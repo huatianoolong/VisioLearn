@@ -1,4 +1,4 @@
-# visiolearn
+# VisioLearn
 VisioLearn is a Flutter-based mobile application that helps users learn by seeing the world around them.
 Using computer vision and AI, the app detects objects through the camera, explains them, and translates the information into the user’s preferred language.
 
